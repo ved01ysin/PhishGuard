@@ -1,10 +1,10 @@
-# PhisGaurd
+# PhishGuard
 
 **SIH Problem Statement ID:** `SIH25159`  
 **Theme:** Cybersecurity  
 **Title:** Real-Time AI/ML-Based Phishing Detection and Prevention System
 
-PishGuard is an AI/ML-driven cybersecurity system designed to detect and prevent phishing attempts in real time. The platform analyzes URLs, webpage signals, content patterns, and behavioral indicators to classify threats and protect users before they interact with malicious resources.
+PhishGuard is an AI/ML-driven cybersecurity system designed to detect and prevent phishing attempts in real time. The platform analyzes URLs, webpage signals, content patterns, and behavioral indicators to classify threats and protect users before they interact with malicious resources.
 
 The repo now contains two model tracks:
 
